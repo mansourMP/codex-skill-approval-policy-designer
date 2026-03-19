@@ -1,0 +1,4 @@
+interface:
+  display_name: "Approval Policy Designer"
+  short_description: "Design practical approval policies for agent actions"
+  default_prompt: "Help me design a practical approval policy for my agent system, including what should always ask, what can auto-run, and what should never run."
